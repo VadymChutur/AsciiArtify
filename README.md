@@ -4,6 +4,6 @@
 
 ## Документація проєкту
 
-1. **Concept** — порівняльний аналіз локальних Kubernetes-інструментів (`minikube`, `kind`, `k3d`), оцінка ліцензійних ризиків Docker/Podman, результати практичних бенчмарків та демо: **[doc/CONCEPT.md](./doc/Concept.md)**
+1. **Concept** — порівняльний аналіз локальних Kubernetes-інструментів (`minikube`, `kind`, `k3d`), оцінка ліцензійних ризиків Docker/Podman, результати практичних бенчмарків та демо: **[doc/Concept.md](./doc/Concept.md)**
 2. **PoC (Proof of Concept)** — розгортання локального кластера `k3d`, встановлення **ArgoCD**, інструкція доступу до графічного інтерфейсу (GUI) та демо-запуск тестового застосунку: **[doc/POC.md](./doc/POC.md)**
 3. **MVP (Minimum Viable Product)** — налаштування повного GitOps-циклу для форку `go-demo-app` в ArgoCD, демонстрація розгортання та автоматичної синхронізації (`Auto-Sync`): **[doc/MVP.md](./doc/MVP.md)**
